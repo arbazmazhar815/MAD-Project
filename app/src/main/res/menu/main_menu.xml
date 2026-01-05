@@ -1,0 +1,27 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_change_theme"
+        android:title="Change Theme"
+        android:icon="@drawable/ic_theme_changer"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@+id/action_theme_light"
+                android:title="Elegant Light" />
+            <item
+                android:id="@+id/action_theme_dark"
+                android:title="Elegant Dark" />
+            <item
+                android:id="@+id/action_theme_custom"
+                android:title="Gold Accented" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout"
+        app:showAsAction="never" />
+
+</menu>

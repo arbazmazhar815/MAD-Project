@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base & Neutral Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey_light">#FFCCCCCC</color>
+    <color name="grey_dark">#FF333333</color>
+
+    <!-- Elegant Professional Theme Palette -->
+    <color name="elegant_primary">#4682B4</color> <!-- Soft Steel Blue -->
+    <color name="elegant_primary_dark">#2E5A87</color> <!-- Deeper Steel Blue -->
+    <color name="elegant_accent">#FFD700</color> <!-- Gentle Gold -->
+    <color name="elegant_background">#F5F5F5</color> <!-- Warm Neutral (White Smoke) -->
+    <color name="elegant_text">#36454F</color> <!-- Charcoal -->
+
+    <!-- Dark Theme Palette -->
+    <color name="dark_primary">#89CFF0</color> <!-- Lighter Soft Blue -->
+    <color name="dark_primary_dark">#4682B4</color> <!-- Steel Blue -->
+    <color name="dark_accent">#FFD700</color> <!-- Gentle Gold -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_text">#FFFFFF</color>
+
+    <!-- Custom 'Gold Accented' Theme Palette -->
+    <color name="custom_primary">#DAA520</color> <!-- GoldenRod -->
+    <color name="custom_primary_dark">#B8860B</color> <!-- DarkGoldenRod -->
+    <color name="custom_accent">#4682B4</color> <!-- Steel Blue -->
+    <color name="custom_background">#FFF8E1</color> <!-- Light Yellow -->
+    <color name="custom_text">#000000</color>
+</resources>

@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Arbaz_Project" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <!-- Light Theme -->
+    <style name="Theme.Arbaz_Project.Light" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/elegant_primary</item>
+        <item name="colorPrimaryVariant">@color/elegant_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/elegant_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/elegant_background</item>
+        <item name="android:textColor">@color/elegant_text</item>
+    </style>
+
+    <!-- Dark Theme -->
+    <style name="Theme.Arbaz_Project.Dark" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="colorPrimaryVariant">@color/dark_primary_dark</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/dark_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="android:textColor">@color/dark_text</item>
+    </style>
+
+    <!-- Custom (Gold Accented) Theme -->
+    <style name="Theme.Arbaz_Project.Custom" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/custom_primary</item>
+        <item name="colorPrimaryVariant">@color/custom_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/custom_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/custom_background</item>
+        <item name="android:textColor">@color/custom_text</item>
+    </style>
+
+    <style name="Theme.Arbaz_Project" parent="Base.Theme.Arbaz_Project" />
+</resources>
